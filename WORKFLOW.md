@@ -138,8 +138,15 @@ badi media files public repo me nahi jayengi).
   hoga — har shot me ek bada kinetic phrase jo bounce karke aaye, underline
   sweep ke saath (jaise "SYSTEM!", "60 DIN", "DIRECTOR BANO"), taaki bina
   awaaz ke bhi baat samajh aaye. Sajawat wala motion nahi, matlab wala motion.
-- SFX sirf CC0 library se, beat-aligned; BGM open-source, voice ke neeche
-  ducked. `CREDITS.txt` har video ke saath.
+- SFX sirf CC0 library se, aur har SFX screen par dikhne wali cheez se
+  match karega — diary par page-turn, phone par ring, stamp par thud,
+  clapper par snap, QR par beep, galat cheez par buzz. Random whoosh/pop
+  nahi chalega.
+- BGM kahani ke saath badlega: problem wale hisse me halka tension bed,
+  solution aate hi warm acoustic bed, crossfade ke saath. Music voice ke
+  neeche sidechain-duck hoga taaki dialogue kabhi dabe nahi. Busy
+  electronic track lambe dialogue ke neeche nahi chalega.
+  `CREDITS.txt` har video ke saath.
 - Loudness: -16 LUFS, true peak -4 dBFS se neeche, export pe measure karke.
 - Output: `out/day-NN-main.mp4`.
 
