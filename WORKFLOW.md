@@ -167,12 +167,11 @@ badi media files public repo me nahi jayengi).
   kaunsa nahi; seekh agle hafte ke scripts me.
 
 
-### Muse credit guardrail (video model)
-Photorealistic clips Muse Video model se bante hain aur ye Muse usage ka
-sabse mehenga hissa hai. Default raasta code/motion-graphics hai (sasta,
-repeatable). Model video sirf tab jab Kumod khaas taur par bole — jaise
-hero shot ya Short ka hook — aur ek video me zyada se zyada 2–3 chhote
-clips. Poora 5–7 minute ka daily video model se kabhi nahi banega.
+### Fully code — koi video/image model nahi
+Kumod ka faisla (2026-12-31): saara visual code se banega — Remotion,
+motion-graphics, HTML/CSS animation, screen recording. Muse Video / image
+model use nahi hoga, kyunki woh Muse credits kha jata hai. Sirf
+ElevenLabs voiceover API chalegi (uske credits alag hain, ledger upar hai).
 
 ## Folder structure
 
