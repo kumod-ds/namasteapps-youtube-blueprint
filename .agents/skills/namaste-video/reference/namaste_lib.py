@@ -240,7 +240,7 @@ def kinetic(d, label, col, lt, t, cy=600):
     cy = cy + math.sin(t * 5) * 4
     pw = max(40, (tw/2 + 44) * ease(lt / 0.3))
     rr(d, [640-pw, cy-56, 640+pw, cy+56], 32, fill=(16,18,24))
-    if a > 0.35:
+    if a > 0.35 and pw >= tw/2 + 24:  # never show text wider than its pill
         d.text((640, cy-size*0.62), label, font=f, fill=WHITE, anchor="ma")
     uw = (tw/2) * ease((lt - 0.18) / 0.35)
     if uw > 6: d.rounded_rectangle([640-uw, cy+40, 640+uw, cy+51], radius=5, fill=col)

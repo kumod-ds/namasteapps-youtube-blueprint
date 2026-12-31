@@ -37,7 +37,10 @@ TTS with alignment). Demo that locked this style: `productions/demo-20s/`
    underline sweep + side ticks, derived from the spoken line, so the point
    lands muted. Meaning-carrying motion, not decoration.
 7. **Minimal captions, no big box.** One small bottom line, 4-word chunks,
-   spoken word highlighted yellow, speaker-colour dot.
+   spoken word highlighted yellow, speaker-colour dot. Captions display in
+   written form ("5 baje", "₹5,000") even when TTS text is spoken-form
+   ("paanch baje"); word highlight timing comes from alignment word-start
+   timestamps, never proportional guessing.
 8. **Characters act:** expression eyebrows (worried/surprised/happy), pupil
    look direction, blink, sweat drops, pink cheeks; body lean, breathing,
    walk leg-swing; elbow-joint arms with fingers; per-shot gestures (point,
@@ -50,11 +53,18 @@ TTS with alignment). Demo that locked this style: `productions/demo-20s/`
     arpeggio+shaker on the grid. Problem section minor key, solution major
     key, clap accents on key beats, final chord ring-out. A library track
     played underneath is NOT sync. Music sidechain-ducked under voice.
-11. **SFX matched to on-screen events** — diary→page-turn, phone→ring,
-    stamp→thud, clapper→snap, QR→beep, wrong thing→error buzz, tick on
-    counters, pop on chips/rows. Random whoosh/pop is banned.
+11. **SFX matched to on-screen events, with density** — diary→page-turn,
+    phone→ring, stamp→thud, clapper→snap, QR→beep, wrong thing→error buzz,
+    tick on counters, pop on chips/rows, panel-expand on cards, check-mark
+    on ✓/confirm, question sting on curiosity beats, soft pop/tick on
+    kinetic entrances (every other shot, varied, low volume), slide tick on
+    speaker changes, riser into major-key lift. A 5–7 min video needs
+    ~90–120 events; ~13 is too sparse (Kumod, 2026-12-31). Random
+    whoosh/pop is banned; every SFX stays under voice.
 12. **Loudness:** -16 LUFS integrated, true peak below -4 dBFS, measured on
-    export.
+    export. Use two-pass loudnorm (measure mix, then linear apply with
+    TP=-4.5); single-pass undershoots (~-17.6 LUFS). BGM present in gaps,
+    sidechain ducking smooth (ratio ~6, release ~500ms, no pumping).
 13. **Content honesty:** public identity MTech AI, IIT Patna only (no remote
     job/SDE/Exec). Verified numbers only. "6 apps" branding (QuickBill is a
     secret 7th app — never mention). ₹5,000 max total budget, teaching free,
