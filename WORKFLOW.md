@@ -142,10 +142,11 @@ badi media files public repo me nahi jayengi).
   match karega — diary par page-turn, phone par ring, stamp par thud,
   clapper par snap, QR par beep, galat cheez par buzz. Random whoosh/pop
   nahi chalega.
-- BGM kahani ke saath badlega: problem wale hisse me halka tension bed,
-  solution aate hi warm acoustic bed, crossfade ke saath. Music voice ke
-  neeche sidechain-duck hoga taaki dialogue kabhi dabe nahi. Busy
-  electronic track lambe dialogue ke neeche nahi chalega.
+- BGM beat-locked hoga: music code me compose hoga taaki har shot cut
+  exactly ek musical accent (kick+bass+chord) par pade, har shot me 2 beats,
+  problem section minor key me aur solution section major key me. Library
+  track ko andaz se neeche chalana sync nahi kehlata. Music voice ke neeche
+  sidechain-duck hoga taaki dialogue kabhi dabe nahi.
   `CREDITS.txt` har video ke saath.
 - Loudness: -16 LUFS, true peak -4 dBFS se neeche, export pe measure karke.
 - Output: `out/day-NN-main.mp4`.
