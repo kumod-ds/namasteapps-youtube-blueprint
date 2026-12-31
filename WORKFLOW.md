@@ -40,7 +40,10 @@ project: **Youtube Blueprint**.
 6. **Sach wale numbers:** downloads, subscribers, dates — jo verified hai
    wahi bolega. Play Store approval ki guarantee kabhi nahi (12 testers /
    14 din closed testing wala sach jab relevant ho).
-7. **ElevenLabs sirf voiceover ke liye.** Music aur SFX hamesha open-source /
+7. **Scene har 2 second ke andar badlega.** Ek hi shot 2 second se zyada
+   nahi rukega — close-up, cutaway, UI zoom, calendar, stamp, reaction,
+   aise chhote shots se pace tez rahega (demo v3: 21.7s me 15 shots).
+8. **ElevenLabs sirf voiceover ke liye.** Music aur SFX hamesha open-source /
    CC0 (editing-videos library, sound-effects library, Freesound CC0) —
    ElevenLabs se music/SFX kabhi nahi.
 
