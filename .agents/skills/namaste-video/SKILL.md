@@ -40,6 +40,18 @@ TTS with alignment). Demo that locked this style: `productions/demo-20s/`
    in-scene prop text (phone UI, scene cards, end-card title, salon sign).
    Energy comes from cuts, gestures, props and BGM accents. Fill the frame:
    characters/props larger and higher so shots don't feel empty.
+   **Solid-color text cards (Kumod, 2026-12-31):** "Jab bhi important text
+   aayega aur character ka need nahi ho, to us time solid color pe text
+   likhna without caption." When an important line/concept lands and the
+   character isn't needed, cut to a full-frame SOLID COLOR background
+   (brand palette: deep green / dark / deep orange / deep blue by beat
+   mood) with the key phrase large, clean and centered — and NO bottom
+   caption during those shots. Character shots keep the bottom synced
+   caption only, no top text. Card timing comes from alignment word
+   timestamps of the key phrase (split shots at phrase boundaries, snap to
+   nearby cut within ~0.45s), card max ~6s, shot cuts still ≤2s with BGM
+   accent + soft panel SFX on card entrance. Phrase short enough to read
+   in the shot; split long phrases across consecutive cards.
 7. **Minimal captions, no big box.** One small bottom line, 4-word chunks,
    spoken word highlighted yellow, speaker-colour dot. Captions display in
    written form ("5 baje", "₹5,000") even when TTS text is spoken-form
@@ -121,7 +133,7 @@ productions/day-NN/
 
 ## QA checklist (every video)
 
-- [ ] Duration 5–7 min; no shot >2s; NO top/kinetic text, bottom caption only
+- [ ] Duration 5–7 min; no shot >2s; NO top/kinetic text; important-text beats = solid-color card WITHOUT caption, character shots = bottom caption only
 - [ ] Voice normal speed, both voices distinct, no clipped words
 - [ ] Lip-sync only on speaker; captions synced, word highlight correct
 - [ ] BGM accent on every cut; music never drowns dialogue
