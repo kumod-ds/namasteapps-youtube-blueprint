@@ -126,7 +126,11 @@ badi media files public repo me nahi jayengi).
 ### Stage 4 — Edit (editing-videos + sound-effects)
 - Voiceover timeline pe scenes bithao; cuts beat aur sawaal-jawab ke
   natural pause pe.
-- Captions: word-level sync, Hinglish jaisa bola gaya waisa hi.
+- Captions: bada box nahi. Neeche ek chhoti line, 4 shabdon ke chunk me,
+  jo shabd bola ja raha hai woh highlight. Screen ka hero motion graphic
+  hoga — har shot me ek bada kinetic phrase jo bounce karke aaye, underline
+  sweep ke saath (jaise "SYSTEM!", "60 DIN", "DIRECTOR BANO"), taaki bina
+  awaaz ke bhi baat samajh aaye. Sajawat wala motion nahi, matlab wala motion.
 - SFX sirf CC0 library se, beat-aligned; BGM open-source, voice ke neeche
   ducked. `CREDITS.txt` har video ke saath.
 - Loudness: -16 LUFS, true peak -4 dBFS se neeche, export pe measure karke.
