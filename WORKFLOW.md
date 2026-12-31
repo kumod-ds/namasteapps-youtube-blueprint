@@ -121,6 +121,13 @@ badi media files public repo me nahi jayengi).
   koi personal data nahi.
 - Render: Remotion/HTML engine, 1920×1080 main video. Is VM pe
   `--concurrency=1` rakho.
+- Character animation code se: expression ke hisaab se eyebrows, aankhon ki
+  direction, blink, paseena/gulaabi gaal; body lean, saans (breathing),
+  chalte waqt pairon ka swing; kohni (elbow) wale haath aur har shot ka
+  gesture — point, stop palm, shrug, dono haath upar, thumbs-up, wave.
+- Lip-sync andaz se nahi: ElevenLabs ke character-alignment timestamps se
+  har akshar par munh ki shape (a/e/o/i/u/b/m/p alag), daant aur jeebh ke
+  saath. Jo bol raha hai sirf usi ka munh hilega.
 - Output: `scenes/` ke rendered clips.
 
 ### Stage 4 — Edit (editing-videos + sound-effects)
