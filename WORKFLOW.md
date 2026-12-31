@@ -166,6 +166,14 @@ badi media files public repo me nahi jayengi).
 - Hafte me ek baar: views, retention, comments ka review — kaunsa hook chala,
   kaunsa nahi; seekh agle hafte ke scripts me.
 
+
+### Muse credit guardrail (video model)
+Photorealistic clips Muse Video model se bante hain aur ye Muse usage ka
+sabse mehenga hissa hai. Default raasta code/motion-graphics hai (sasta,
+repeatable). Model video sirf tab jab Kumod khaas taur par bole — jaise
+hero shot ya Short ka hook — aur ek video me zyada se zyada 2–3 chhote
+clips. Poora 5–7 minute ka daily video model se kabhi nahi banega.
+
 ## Folder structure
 
 ```text
