@@ -17,6 +17,7 @@ ka koi vaada, number ya date video me nahi jayegi.
 | Motion graphics | `motion-broll`, `explainer-*` | Explainer scenes, kinetic type, B-roll cutaways |
 | Edit judgment | `editing-videos` | Pacing, cuts, captions, audio, color, thumbnail/title, CC0 sounds/graphics |
 | Sound pass | `sound-effects` | Beat-aligned CC0 SFX, LUFS check, credits file |
+| **Locked video system** | **`namaste-video`** | **Kumod-approved (2026-12-31) end-to-end system: character/expression/lip-sync, ≤2s shots, kinetic+captions, beat-locked BGM, event SFX, normal-speed voice. Reference code in the skill folder; this is the only skill committed to the repo** |
 
 Skills `.agents/skills/` me local hain (public repo me nahi). Antigravity
 project: **Youtube Blueprint**.
@@ -52,8 +53,9 @@ project: **Youtube Blueprint**.
 - API key `.env` me rahegi (`.env.example` dekho). **Key kabhi commit nahi
   hogi, chat me nahi aayegi, public repo me nahi jayegi.**
 - Kumod ki voice: Raghav (`4BoDaQ6aygOP6fpsUmJe`), Eleven v4 expressive tags.
-- Rohit ki voice: alag, distinct voice — Day 1 se pehle lock karni hai
-  (decision pending, neeche dekho).
+- Rohit ki voice: `35h4XgJYQYdHtGbOCg7x` (demo se lock, 2026-12-31).
+- **Voice speed hamesha normal (1.0).** `atempo` speedup kabhi nahi — demo
+  1.12× sped-up laga tha, Kumod ne mana kiya (2026-12-31).
 - Har character ki lines alag generate hongi, timestamps ke saath, taaki
   captions aur cuts word-level pe sync hon
   (`editing-videos/recipes/narrated-screen-tutorial/` ka gen-voice template
