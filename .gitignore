@@ -7,3 +7,6 @@
 .agents/skills/motion-broll/
 .agents/skills/object-separation/
 .agents/skills/sound-effects/
+.agents/skills/editing-videos/
+.env
+productions/

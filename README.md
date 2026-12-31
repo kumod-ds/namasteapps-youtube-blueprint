@@ -11,3 +11,7 @@
 - **Rule:** Production-level apps only. No toy apps. Quality se no compromise.
 
 Pura plan: [60-days-roadmap.md](60-days-roadmap.md)
+
+Daily video production workflow: [WORKFLOW.md](WORKFLOW.md) — roadmap ke har
+Day se script, voiceover, visuals, edit, Short, thumbnail aur publish tak ka
+end-to-end pipeline, installed agent skills ke saath.
