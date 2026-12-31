@@ -10,3 +10,4 @@
 .agents/skills/editing-videos/
 .env
 productions/
+__pycache__/
