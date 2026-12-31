@@ -251,7 +251,7 @@ def kinetic(d, label, col, lt, t, cy=600):
             d.line([x, y, x + sx*17, y - 13], fill=col, width=8)
 
 def mini_caption(d, words, cur, speaker):
-    lo = max(0, min(cur - 1, len(words) - 4)); hi = min(len(words), lo + 4)
+    lo = (cur // 4) * 4; hi = min(len(words), lo + 4)  # stable chunk, no per-word sliding
     chunk = words[lo:hi]
     f = font(34)
     widths = [d.textlength(w, font=f) for w in chunk]

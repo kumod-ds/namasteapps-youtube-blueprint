@@ -40,7 +40,17 @@ TTS with alignment). Demo that locked this style: `productions/demo-20s/`
    spoken word highlighted yellow, speaker-colour dot. Captions display in
    written form ("5 baje", "₹5,000") even when TTS text is spoken-form
    ("paanch baje"); word highlight timing comes from alignment word-start
-   timestamps, never proportional guessing.
+   timestamps, never proportional guessing. Caption sync rules (measured
+   Day 2, 2026-12-31): alignment timestamps are absolute in the raw turn mp3
+   (no trim offset; voice placement in mix is exact), but alignment word
+   starts average ~36ms AFTER actual audio onset — lead the highlight by
+   ~80ms so it lands with the sound. Chunks must be STABLE fixed 4-word
+   groups (chunk changes every 4 words); a sliding window that shifts every
+   word reads as out-of-sync even when timings are right. Drop standalone
+   punctuation tokens ("—") from caption words AND their timings, or the
+   highlight sits on a dash during pauses. Verify sync by measuring audio
+   silence-resumption onsets vs alignment word starts (target delta <100ms)
+   and cross-correlating voice turns against the final mix.
 8. **Characters act:** expression eyebrows (worried/surprised/happy), pupil
    look direction, blink, sweat drops, pink cheeks; body lean, breathing,
    walk leg-swing; elbow-joint arms with fingers; per-shot gestures (point,
