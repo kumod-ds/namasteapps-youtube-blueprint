@@ -1,2 +1,3 @@
 # Installed agent skills are large third-party checkouts; keep them local.
 .agents/skills/video-shotcraft/
+.agents/skills/cinematic-director/
