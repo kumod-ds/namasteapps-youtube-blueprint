@@ -19,7 +19,9 @@ def clamp(x): return max(0.0, min(1.0, x))
 def ease(x): x = clamp(x); return 1 - (1 - x) ** 3
 def bounce(x): x = clamp(x); return 1 - abs(math.cos(x * math.pi * 2.2)) * (1 - x) ** 1.5
 def lerp(a, b, x): return a + (b - a) * x
-def rr(d, box, r, **kw): d.rounded_rectangle(box, radius=int(r), **kw)
+def rr(d, box, r, **kw):
+    r = max(0, min(int(r), int((box[2]-box[0])/2)-1, int((box[3]-box[1])/2)-1))
+    d.rounded_rectangle(box, radius=r, **kw)
 def text_center(d, cx, y, s, f, fill=DARK): d.text((cx, y), s, font=f, fill=fill, anchor="ma")
 
 def mouth_shape(ch):

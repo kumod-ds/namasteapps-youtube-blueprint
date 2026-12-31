@@ -7,7 +7,7 @@ description: Locked production system for Namaste Apps 60-day YouTube series vid
 
 Source of truth for content: `60-days-roadmap.md`. Pipeline/gates: `WORKFLOW.md`.
 Reference implementation: `reference/` in this folder
-(`namaste_lib.py` character/props/kinetic/captions, `make_bgm.py` beat-locked
+(`namaste_lib.py` character/props/captions, `make_bgm.py` beat-locked
 BGM composer, `mix_audio.py` voice+BGM+SFX mixer, `gen_voice.py` ElevenLabs
 TTS with alignment). Demo that locked this style: `productions/demo-20s/`
 (v7, 21.7s vertical).
@@ -32,10 +32,14 @@ TTS with alignment). Demo that locked this style: `productions/demo-20s/`
    permission); never print/log/commit it.
 5. **No shot longer than 2 seconds.** Cut every ~1.4–1.9s: speaker close-up,
    two-shot, listener reaction, prop insert (diary/phone/calendar/app/
-   ledger/clapper), kinetic card. Punch-in zoom on each cut.
-6. **Kinetic hero phrase per shot** — one big phrase bouncing in with
-   underline sweep + side ticks, derived from the spoken line, so the point
-   lands muted. Meaning-carrying motion, not decoration.
+   ledger/clapper), scene card. Punch-in zoom on each cut.
+6. **NO kinetic/top phrase text (Kumod, 2026-12-31).** The kinetic hero
+   phrase + header chip were REMOVED — with bottom captions they read as
+   two captions ("why two captions? top captions ko remove kro"). Single
+   bottom caption only. No text overlays except bottom captions and
+   in-scene prop text (phone UI, scene cards, end-card title, salon sign).
+   Energy comes from cuts, gestures, props and BGM accents. Fill the frame:
+   characters/props larger and higher so shots don't feel empty.
 7. **Minimal captions, no big box.** One small bottom line, 4-word chunks,
    spoken word highlighted yellow, speaker-colour dot. Captions display in
    written form ("5 baje", "₹5,000") even when TTS text is spoken-form
@@ -66,8 +70,8 @@ TTS with alignment). Demo that locked this style: `productions/demo-20s/`
 11. **SFX matched to on-screen events, with density** — diary→page-turn,
     phone→ring, stamp→thud, clapper→snap, QR→beep, wrong thing→error buzz,
     tick on counters, pop on chips/rows, panel-expand on cards, check-mark
-    on ✓/confirm, question sting on curiosity beats, soft pop/tick on
-    kinetic entrances (every other shot, varied, low volume), slide tick on
+    on ✓/confirm, question sting on curiosity beats, soft tick on shot cuts
+    (every other shot, varied, very low volume), slide tick on
     speaker changes, riser into major-key lift. A 5–7 min video needs
     ~90–120 events; ~13 is too sparse (Kumod, 2026-12-31). Random
     whoosh/pop is banned; every SFX stays under voice.
@@ -107,7 +111,7 @@ productions/day-NN/
    (`reference/gen_voice.py`); ledger characters in `credits.md`. On
    credit/quota error: stop and report exactly where.
 3. Build timeline: turns back-to-back with ~0.35s gaps; split into ≤2s
-   shots; assign shot type + kinetic phrase + expression/gesture per shot.
+   shots; assign shot type + expression/gesture per shot (no kinetic phrase).
 4. Render frames in parallel chunks (PIL), encode 24fps, upscale to
    1920×1080 if rendered at 720p.
 5. Compose BGM beat-locked to the shot cuts (`reference/make_bgm.py`).
@@ -117,7 +121,7 @@ productions/day-NN/
 
 ## QA checklist (every video)
 
-- [ ] Duration 5–7 min; no shot >2s; kinetic phrase every shot
+- [ ] Duration 5–7 min; no shot >2s; NO top/kinetic text, bottom caption only
 - [ ] Voice normal speed, both voices distinct, no clipped words
 - [ ] Lip-sync only on speaker; captions synced, word highlight correct
 - [ ] BGM accent on every cut; music never drowns dialogue
